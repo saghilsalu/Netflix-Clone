@@ -1,0 +1,47 @@
+.banner{
+
+    background-size: cover;
+    height: 510px;
+    color: white;
+}
+.content{
+    font-size: 12px;
+    padding-top: 12rem;
+    height: 200px;
+    padding-left: 1rem;
+}
+.title{
+    font-size: 3rem;
+    padding-bottom: 0.3rem;
+}
+.button{
+    color: rgb(255, 255, 255);
+    background-color: rgb(51,51,51,0.7);
+    cursor: pointer;
+    border: none;
+    outline: none;
+    font-weight: 700;
+    border-radius: 5px;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    margin-right: 1rem;
+}
+.button:hover{
+    background-color: #e6e6e6;
+    color: black;
+}
+
+.description{
+    width:45rem;
+    line-height: 1.3;
+    padding-top: 1.2rem;
+    font-size: 0.9rem;
+    max-width: 23rem;
+}
+.fade_bottom{
+    height: 7.4rem;
+    background-image: linear-gradient(180deg, transparent, rgba(37, 37, 37, 0.61), #111);
+
+}
